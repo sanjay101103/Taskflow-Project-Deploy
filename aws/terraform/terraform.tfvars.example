@@ -1,0 +1,6 @@
+aws_region       = "ap-south-1"
+project_name     = "taskflow"
+instance_type    = "t2.micro"
+key_pair_name    = "my-ec2-keypair"        # must already exist in your AWS account
+ssh_allowed_cidr = "203.0.113.10/32"        # replace with your own IP for security
+s3_bucket_name   = "taskflow-attachments-yourname-2026"
